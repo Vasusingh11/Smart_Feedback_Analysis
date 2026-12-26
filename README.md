@@ -2,22 +2,20 @@
 
 ![Python](https://img.shields.io/badge/python-v3.8+-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
-![Build](https://img.shields.io/badge/build-passing-brightgreen.svg)
 ![NLP](https://img.shields.io/badge/NLP-NLTK%20%7C%20TextBlob-orange.svg)
 ![Database](https://img.shields.io/badge/database-SQL%20Server-red.svg)
 ![BI](https://img.shields.io/badge/BI-Power%20BI-yellow.svg)
 
-An automated customer sentiment analysis platform using NLP, SQL, and Power BI to derive actionable insights from customer feedback with 40% efficiency improvement.
+An automated customer sentiment analysis platform using NLP, SQL, and Power BI to derive actionable insights from customer feedback.
 
 ![Platform Architecture](assets/architecture_diagram.png)
 
 ## 🚀 Features
 
-- **Automated Sentiment Analysis**: Uses NLTK VADER + TextBlob for 87%+ accuracy
+- **Automated Sentiment Analysis**: Uses NLTK VADER + TextBlob to score each comment
 - **Topic Extraction**: ML-powered topic modeling with TF-IDF + K-means clustering
 - **Real-time Dashboards**: Interactive Power BI visualizations with custom DAX measures
-- **40% Efficiency Gain**: Reduces manual analysis time from 8 hours to 5 hours per week
-- **Scalable Processing**: Handles 10,000+ feedback items per batch vs. 100 manually
+- **Scalable Processing**: Processes feedback in batches
 - **Multi-source Integration**: Processes feedback from emails, surveys, social media
 - **Automated Reporting**: Scheduled pipeline runs every 4 hours with error handling
 
@@ -30,16 +28,6 @@ An automated customer sentiment analysis platform using NLP, SQL, and Power BI t
 | **Visualization** | Power BI with custom DAX measures | Interactive dashboards and reporting |
 | **Automation** | Schedule library, logging | Automated pipeline execution |
 | **Deployment** | Docker, CI/CD pipeline | Production deployment and scaling |
-
-## 📊 Platform Impact
-
-| Metric | Before | After | Improvement |
-|--------|--------|-------|-------------|
-| **Processing Time** | 8 hours/week | 5 hours/week | 40% reduction |
-| **Feedback Volume** | 100 items/week | 10,000+ items/batch | 100x increase |
-| **Sentiment Accuracy** | Manual (subjective) | 87% validated | Consistent & reliable |
-| **Reporting Frequency** | Weekly | Real-time | Instant insights |
-| **Topic Identification** | Manual grouping | 25+ auto-detected | Comprehensive coverage |
 
 ## 🏗️ System Architecture
 
@@ -112,24 +100,11 @@ An automated customer sentiment analysis platform using NLP, SQL, and Power BI t
    - Connect to your SQL Server database
    - Refresh data and customize as needed
 
-## 📈 Business Value & ROI
+## 📈 What It Is For
 
-### Immediate Benefits
-- **Time Savings**: 40% reduction in manual analysis time
-- **Scalability**: Process 100x more data with same resources
-- **Consistency**: Eliminate human bias in sentiment scoring
-- **Real-time Insights**: Instant dashboard updates vs weekly reports
-
-### Strategic Impact
-- **Customer Retention**: Identify issues before they escalate
-- **Product Development**: Data-driven feature prioritization based on feedback themes
-- **Competitive Advantage**: Faster response to market feedback and trends
-- **Cost Optimization**: Reduce need for large manual analysis teams
-
-### Financial Impact
-- **Annual Savings**: $20,000+ in reduced manual labor costs
-- **Revenue Impact**: 15% improvement in customer satisfaction through faster issue resolution
-- **Operational Efficiency**: 3x faster time-to-insight for customer feedback
+- **Consistency**: Scores every comment with the same rules
+- **Prioritization**: Groups feedback into topics so recurring issues stand out
+- **Monitoring**: Shows sentiment over time in a Power BI dashboard
 
 ## 🔧 Configuration
 
@@ -226,25 +201,9 @@ python -m pytest tests/test_topic_extraction.py -v
 python -m pytest tests/ --cov=src --cov-report=html
 ```
 
-### Test Coverage
-- **Sentiment Analysis**: 95% accuracy on validation dataset
-- **Topic Extraction**: 92% relevance score on manual review
-- **Data Pipeline**: 100% success rate on test scenarios
-- **Error Handling**: All edge cases covered with appropriate fallbacks
-
-## 📊 Performance Metrics
-
-### Processing Performance
-- **Speed**: 1,000 feedback items processed per minute
-- **Accuracy**: 87% sentiment classification accuracy vs manual labeling
-- **Throughput**: 50,000+ items processed per day
-- **Reliability**: 99.5% uptime with automated error recovery
-
-### Business Metrics
-- **Customer Satisfaction Tracking**: 92% accuracy in trend detection
-- **Issue Identification**: 78% faster detection of negative sentiment spikes
-- **Topic Relevance**: 89% accuracy in automated topic categorization
-- **Actionable Insights**: 65% of generated insights lead to business actions
+### What the tests cover
+Sentiment analysis, topic extraction and database handling. Accuracy has not yet been
+measured against hand-labelled feedback, so no accuracy figure is claimed here.
 
 ## 🔍 Use Cases & Applications
 

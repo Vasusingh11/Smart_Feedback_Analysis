@@ -324,8 +324,8 @@ python scripts/run_analysis.py run
 ## 🎯 Key Benefits
 
 ### Business Value
-- **40% Time Savings**: Automated vs manual analysis
-- **Scalable Processing**: Handle 10,000+ feedback items
+- **Automation**: Scores and groups feedback without manual tagging
+- **Scalable Processing**: Handle feedback in batches
 - **Real-time Insights**: Instant dashboard updates
 - **Actionable Intelligence**: Data-driven decision making
 
